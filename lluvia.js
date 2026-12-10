@@ -28,7 +28,7 @@
     items.length=n;
     leerColor();
   }
-/*
+  
   function tornillo(it){
     var s=it.s, L=it.L, hh=s*0.7, w=s*0.55, y;
     ctx.save(); ctx.translate(it.x,it.y); ctx.rotate(it.a);
@@ -42,50 +42,6 @@
     ctx.stroke();
     ctx.restore();
   }
-  */
-  function tornillo(it){
-    var s = it.s * 1.3; // Escala base ajustada para que tenga presencia similar al tornillo
-    var pin = s * 0.35; // Largo de los pines
-    var inner = s * 0.55; // Tamaño del núcleo interno
-    var i, pos;
-
-    ctx.save();
-    ctx.translate(it.x, it.y);
-    ctx.rotate(it.a);
-    ctx.strokeStyle = "rgba(" + color + "," + it.o + ")";
-    ctx.fillStyle = "rgba(" + color + "," + (it.o * 0.35) + ")";
-    ctx.lineWidth = 1.4;
-    ctx.lineJoin = "round";
-
-    // Cuerpo principal del microchip
-    ctx.beginPath();
-    ctx.rect(-s, -s, s * 2, s * 2);
-    ctx.fill();
-    ctx.stroke();
-
-    // Núcleo interno (silicio) y muesca de orientación
-    ctx.strokeRect(-inner, -inner, inner * 2, inner * 2);
-    ctx.beginPath();
-    ctx.arc(-s * 0.65, -s * 0.65, s * 0.14, 0, Math.PI * 2);
-    ctx.stroke();
-
-    // Pines metálicos en los 4 lados (3 pines por lado)
-    ctx.beginPath();
-    for(i = -1; i <= 1; i++){
-        pos = i * (s * 0.52);
-        // Arriba
-        ctx.moveTo(pos, -s); ctx.lineTo(pos, -s - pin);
-        // Abajo
-        ctx.moveTo(pos, s);  ctx.lineTo(pos, s + pin);
-        // Izquierda
-        ctx.moveTo(-s, pos); ctx.lineTo(-s - pin, pos);
-        // Derecha
-        ctx.moveTo(s, pos);  ctx.lineTo(s + pin, pos);
-    }
-    ctx.stroke();
-
-    ctx.restore();
-}
 
   var last=0;
   function cuadro(t){
