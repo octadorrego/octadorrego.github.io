@@ -37,8 +37,8 @@
       var d=document.createElement("div"); d.className="rec";
       var h=document.createElement("h3"); h.textContent=SERV[k].nombre;
       var p=document.createElement("p"); p.textContent=SERV[k].desc;
-      //var q=document.createElement("p"); q.className="porque"; q.textContent="Lo sugerimos porque marcaste: "+porServicio[k].join("; ")+".";
-      d.appendChild(h); d.appendChild(p); //d.appendChild(q);
+      var q=document.createElement("p"); q.className="porque"; q.textContent="Lo sugerimos porque marcaste: "+porServicio[k].join("; ")+".";
+      d.appendChild(h); d.appendChild(p); d.appendChild(q);
       lista.appendChild(d);
     });
 
