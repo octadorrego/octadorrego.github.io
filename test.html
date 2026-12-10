@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué servicio necesito? | Dorrego Service</title>
+<meta name="description" content="Marcá lo que le pasa a tu PC o notebook y mirá qué servicios te conviene reservar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%96%A5%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="lluvia" aria-hidden="true"></canvas>
+<header class="site-header">
+  <a class="brand" href="index.html">Dorrego Service</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="reservar.html">Reservar</a>
+    <a href="test.html" aria-current="page">Test</a>
+    <a href="compartir.html">Compartir</a>
+  </nav>
+</header>
+<main class="narrow">
+  <h1>¿Qué servicio necesito?</h1>
+  <p class="sub">Marcá todo lo que le pasa a tu equipo y te sugerimos qué servicios reservar.</p>
+
+  <section class="panel" aria-labelledby="t-sint">
+    <h2 id="t-sint">¿Qué le pasa a tu equipo?</h2>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="pasta,limpieza"><span>Se calienta mucho o se apaga sola</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="limpieza"><span>El ventilador hace mucho ruido</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="limpieza"><span>Nunca le hicieron una limpieza interna</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="pasta"><span>Tiene varios años y nunca se le cambió la pasta térmica</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="optimizacion"><span>Tarda mucho en encender o se traba</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="optimizacion"><span>Aparecen publicidades o programas que no instalé</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="windows"><span>Windows falla, no arranca, pide activación o quiero empezar de cero</span></label>
+    <label class="opt"><input type="checkbox" name="sintoma" data-servicios="office"><span>Necesito Word, Excel o PowerPoint</span></label>
+  </section>
+
+  <p class="error" id="error" role="alert"></p>
+  <button type="button" class="btn block" id="ver">Ver qué necesito</button>
+
+  <section class="panel" id="resultado" hidden tabindex="-1" style="margin-top:20px" aria-labelledby="t-res">
+    <h2 id="t-res">Te sugerimos estos servicios</h2>
+    <div id="recomendados"></div>
+    <p class="hint">Es una orientación. El diagnóstico final se confirma al revisar el equipo.</p>
+    <div class="res-actions">
+      <a class="btn block" id="ir-reservar" href="reservar.html">Reservar con estos servicios</a>
+      <a class="btn wa block" id="consultar" href="#" target="_blank" rel="noopener">Prefiero consultar por WhatsApp</a>
+      <button type="button" class="btn sec block" id="rehacer">Volver a empezar</button>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <span>Dorrego Service, mantenimiento de PC y notebook</span>
+  <span class="foot-links">
+    <a href="reservar.html">Reservar</a>
+    <a href="test.html">Test</a>
+    <a href="compartir.html">Recomendar</a>
+    <a href="https://wa.me/5492262536757" target="_blank" rel="noopener">WhatsApp</a>
+  </span>
+</footer>
+<script src="js/config.js" defer></script>
+<script src="js/lluvia.js" defer></script>
+<script src="js/test.js" defer></script>
+</body>
+</html>

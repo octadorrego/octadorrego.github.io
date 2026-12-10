@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recomendar a un amigo | Dorrego Service</title>
+<meta name="description" content="Compartí Dorrego Service con alguien que necesite arreglar o mejorar su PC o notebook.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%96%A5%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="lluvia" aria-hidden="true"></canvas>
+<header class="site-header">
+  <a class="brand" href="index.html">Dorrego Service</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="reservar.html">Reservar</a>
+    <a href="test.html">Test</a>
+    <a href="compartir.html" aria-current="page">Compartir</a>
+  </nav>
+</header>
+<main class="narrow">
+  <h1>Recomendar a un amigo</h1>
+  <p class="sub">Si conocés a alguien con una PC o notebook que necesite mantenimiento, pasale la página.</p>
+
+  <section class="panel" aria-labelledby="t-msg">
+    <h2 id="t-msg">Tu mensaje</h2>
+    <label for="mensaje" class="muted">Podés cambiarlo antes de enviarlo.</label>
+    <textarea id="mensaje">Te recomiendo Dorrego Service para el mantenimiento de PC y notebook: cambio de pasta térmica, limpieza, optimización e instalación de Windows y Office. Mirá los servicios y reservá acá:</textarea>
+    <p class="linkbox" id="link"></p>
+
+    <div class="res-actions">
+      <button type="button" class="btn block" id="compartir" hidden>Compartir</button>
+      <a class="btn wa block" id="whatsapp" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <button type="button" class="btn sec block" id="copiar">Copiar mensaje y link</button>
+    </div>
+    <p class="estado" id="estado" role="status"></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <span>Dorrego Service, mantenimiento de PC y notebook</span>
+  <span class="foot-links">
+    <a href="reservar.html">Reservar</a>
+    <a href="test.html">Test</a>
+    <a href="compartir.html">Recomendar</a>
+    <a href="https://wa.me/5492262536757" target="_blank" rel="noopener">WhatsApp</a>
+  </span>
+</footer>
+<script src="js/lluvia.js" defer></script>
+<script src="js/compartir.js" defer></script>
+</body>
+</html>

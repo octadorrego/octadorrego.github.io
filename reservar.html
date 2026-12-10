@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reservar | Dorrego Service</title>
+<meta name="description" content="Elegí los servicios, el tipo de equipo y la modalidad. Mirá la cotización y reservá por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%96%A5%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="lluvia" aria-hidden="true"></canvas>
+<header class="site-header">
+  <a class="brand" href="index.html">Dorrego Service</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="reservar.html" aria-current="page">Reservar</a>
+    <a href="test.html">Test</a>
+    <a href="compartir.html">Compartir</a>
+  </nav>
+</header>
+<main class="narrow">
+  <h1>Reservar un servicio</h1>
+  <p class="sub">Elegí los servicios que necesitás, indicá tu tipo de equipo y reservá por WhatsApp.</p>
+
+  <p class="aviso" id="aviso-test" hidden>Marcamos los servicios que te sugirió el test. Podés cambiarlos.</p>
+
+  <section class="panel">
+    <h2>1. ¿Qué servicios querés? <small class="muted" style="font-weight:400">(podés elegir varios)</small></h2>
+    <label class="opt"><input type="checkbox" name="servicio" data-key="pasta" value="Cambio de pasta térmica"><span>Cambio de pasta térmica</span></label>
+    <label class="opt"><input type="checkbox" name="servicio" data-key="limpieza" value="Limpieza de hardware"><span>Limpieza de hardware</span></label>
+    <label class="opt"><input type="checkbox" name="servicio" data-key="optimizacion" value="Optimización de software"><span>Optimización de software</span></label>
+    <label class="opt"><input type="checkbox" name="servicio" data-key="windows" value="Instalación y activación de Windows"><span>Instalación y activación de Windows</span></label>
+    <label class="opt"><input type="checkbox" name="servicio" data-key="office" value="Instalación y activación de Office"><span>Instalación y activación de Office</span></label>
+    <p class="hint">¿No sabés qué elegir? <a href="test.html">Hacé el test</a>.</p>
+  </section>
+
+  <section class="panel">
+    <h2>2. ¿Qué tipo de equipo tenés?</h2>
+    <div class="row">
+      <label class="opt"><input type="radio" name="equipo" value="PC"><span>PC</span></label>
+      <label class="opt"><input type="radio" name="equipo" value="Notebook"><span>Notebook</span></label>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>3. ¿Cómo querés el servicio?</h2>
+    <div class="row">
+      <label class="opt"><input type="radio" name="modalidad" value="A domicilio"><span>A domicilio</span></label>
+      <label class="opt"><input type="radio" name="modalidad" value="Entrego el equipo"><span>Entrego el equipo</span></label>
+    </div>
+    <p class="hint">El servicio a domicilio tiene un costo extra por el traslado.</p>
+  </section>
+
+  <p class="error" id="error" role="alert"></p>
+  <button type="button" class="btn wa block" id="reservar">Consultar</button>
+  <p class="note">Antes de continuar te mostraremos la cotización.</p>
+</main>
+
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <h3 id="mt">Tu cotización</h3>
+    <div class="price" id="precio"></div>
+    <p class="extra" id="extra"></p>
+    <p class="ask">¿Querés continuar?</p>
+    <div class="btns">
+      <a class="btn wa block" id="continuar" href="#" target="_blank" rel="noopener">Sí, continuar por WhatsApp</a>
+      <button type="button" class="btn sec block" id="cancelar">Cancelar</button>
+    </div>
+  </div>
+</div>
+<footer class="site-footer">
+  <span>Dorrego Service, mantenimiento de PC y notebook</span>
+  <span class="foot-links">
+    <a href="reservar.html">Reservar</a>
+    <a href="test.html">Test</a>
+    <a href="compartir.html">Recomendar</a>
+    <a href="https://wa.me/5492262536757" target="_blank" rel="noopener">WhatsApp</a>
+  </span>
+</footer>
+<script src="js/config.js" defer></script>
+<script src="js/lluvia.js" defer></script>
+<script src="js/reservar.js" defer></script>
+</body>
+</html>
