@@ -41,7 +41,7 @@
     leerColor();
   }
 
-  function chip(it){
+  function tornillo(it){
     var s=it.s, pin=it.pin, inner=s*0.55, i, pos;
     ctx.save();
     ctx.translate(it.x,it.y);
